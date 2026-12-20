@@ -1,6 +1,6 @@
 # k-editor-pairs
 
-K1271 · 括号配对 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1271 · 括号配对 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 嵌套括号配对定位引擎，从左括号位置出发按深度计数匹配对应右括号 `() [] {}` 并检测未闭合。
 
@@ -11,7 +11,7 @@ K1271 · 括号配对 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import editor_pairs;`：
 
 ```sh
-k add kense-labs/k-editor-pairs --version "^0.1.0"
+k add kense-labs/k-editor-pairs --version "^0.1.1"
 k lock
 k audit
 ```
