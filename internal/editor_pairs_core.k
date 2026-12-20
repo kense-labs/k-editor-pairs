@@ -1,4 +1,4 @@
-namespace core;
+namespace editor_pairs_core;
 
 fn close_for(b: u8) -> u8 {
     if b == 40 { return 41; } // ()

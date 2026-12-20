@@ -1,7 +1,7 @@
 namespace editor_pairs;
 
 import std;
-import .internal.core;
+import .internal.editor_pairs_core;
 
 struct PairMatch {
     ok:        bool = false,
@@ -22,7 +22,7 @@ fn match_pair(src: const u8[:], open_pos: i64) -> PairMatch {
         return PairMatch { ok: false, rc: 1, .. };
     }
     let open_ch = src[open_pos];
-    let close_ch = core::close_for(open_ch);
+    let close_ch = editor_pairs_core::close_for(open_ch);
     if close_ch == 0 {
         return PairMatch { ok: false, rc: 1, .. };
     }
