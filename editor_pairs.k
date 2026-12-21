@@ -10,14 +10,14 @@ struct PairMatch {
     max_depth: i64  = 0,
 }
 
-fn pairs_diagnostic(rc: i64) -> const u8[:] {
+inline fn pairs_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "not_opening_bracket"; }
     if rc == 2 { return "unmatched_bracket"; }
     return "unknown_error";
 }
 
-fn match_pair(src: const u8[:], open_pos: i64) -> PairMatch {
+inline fn match_pair(src: const u8[:], open_pos: i64) -> PairMatch {
     if open_pos < 0 || open_pos >= src.len {
         return PairMatch { ok: false, rc: 1, .. };
     }
